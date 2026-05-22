@@ -1,0 +1,6 @@
+images/*
+.idea/
+.vs/
+node_modules/
+*.zip
+*.pdf
